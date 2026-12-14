@@ -1,0 +1,46 @@
+# Edited Blender scenes are distributed separately through GitHub Releases.
+*.blend
+*.blend[0-9]*
+*.blend@
+*.blend.gz
+*.blend.tmp
+*.blend.bak
+
+# Only the synthesized ambience is part of the project.
+music/*
+*.lrc
+*.mp3
+*.wav
+*.aac
+*.m4a
+*.mov
+*.mp4
+*.flac
+!music/Road.flac
+/cover.*
+/timing.json
+
+# Render output, analysis and local working files
+/frames*/
+/film/
+/work/
+/review/
+/outputs/
+*.log
+__pycache__/
+*.py[cod]
+.DS_Store
+._*
+*.tmp
+*.swp
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.kdbx
+*.secret
+*.secrets
+.idea/
+.vscode/
